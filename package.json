@@ -16,16 +16,16 @@
   "categories": [
     "Themes"
   ],
-    "keywords": [
-        "theme",
-        "dark",
-        "color theme",
-        "over",
-        "overdrive",
-        "overdrive theme",
-        "sten",
-        "stenly"
-    ],
+  "keywords": [
+    "theme",
+    "dark",
+    "color theme",
+    "over",
+    "overdrive",
+    "overdrive theme",
+    "sten",
+    "stenly"
+  ],
   "contributes": {
     "themes": [
       {
@@ -34,5 +34,11 @@
         "path": "./themes/Overdrive-color-theme.json"
       }
     ]
+  },
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
   }
 }
