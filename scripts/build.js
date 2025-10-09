@@ -20,7 +20,7 @@ const syntaxText = readRaw(path.join(__dirname, "../themes/syntax.json"));
 const uiText = readRaw(path.join(__dirname, "../themes/ui.json"));
 
 const finalText = `{
-  ${baseText.slice(1, -1)}, 
+  ${baseText.slice(1, -1)},
   "colors": ${uiText},
   "tokenColors": ${syntaxText}
 }`;
@@ -35,7 +35,7 @@ const finalText = `{
   });
 
   fs.writeFileSync(
-    path.join(__dirname, "../themes/Overdrive-color-theme-1.json"),
+    path.join(__dirname, "../themes/Overdrive-color-theme.json"),
     prettyText,
     "utf8"
   );
